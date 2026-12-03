@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#193b32">
+    <meta name="description" content="Explora el menú de Fritos Chips: comida rápida preparada al momento, con precios y descripciones.">
+    <title>Menú | Fritos Chips</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="../index.html" aria-label="Fritos Chips, inicio">
+            <span class="brand-mark">F</span>
+            <span>fritos<span class="brand-accent">chips</span></span>
+        </a>
+        <nav class="main-nav" aria-label="Navegación principal">
+            <a class="nav-link" href="../index.html">Inicio</a>
+            <a class="nav-link active" href="menu.html">Menú</a>
+            <a class="nav-cta" href="#carrito">Mi pedido <span class="cart-count" id="cart-count">0</span></a>
+        </nav>
+    </header>
+
+    <main class="catalog-layout">
+        <section class="catalog" id="favoritos" aria-labelledby="catalog-title">
+            <div class="catalog-intro">
+                <a class="back-link" href="../index.html">← Volver al inicio</a>
+                <span class="eyebrow">HECHO PARA DISFRUTAR</span>
+                <h1 id="catalog-title">Lo rico empieza aquí<span>.</span></h1>
+                <p>Elige tu favorito, nosotros lo preparamos al momento.</p>
+            </div>
+
+            <div class="catalog-toolbar">
+                <div class="filter-list" role="group" aria-label="Filtrar productos">
+                    <button class="filter-chip selected" type="button" data-filter="todos" aria-pressed="true">Todo</button>
+                    <button class="filter-chip" type="button" data-filter="hamburguesas" aria-pressed="false">Hamburguesas</button>
+                    <button class="filter-chip" type="button" data-filter="pizza" aria-pressed="false">Pizza</button>
+                    <button class="filter-chip" type="button" data-filter="venezolanos" aria-pressed="false">Favoritos venezolanos</button>
+                    <button class="filter-chip" type="button" data-filter="acompanantes" aria-pressed="false">Para compartir</button>
+                </div>
+                <p class="price-note">Precios referenciales en USD</p>
+            </div>
+
+            <div class="product-grid">
+                <article class="product-card" id="hamburguesas" data-category="hamburguesas">
+                    <div class="product-image">
+                        <span class="product-tag">Favorito</span>
+                        <img src="../assets/images/img23.png" alt="Hamburguesa Smash Fritos">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-title-row"><h2>Smash Fritos</h2><span class="product-price">$9.50</span></div>
+                        <p>Doble carne a la plancha, queso cheddar, cebolla caramelizada y nuestra salsa de la casa.</p>
+                        <div class="product-meta"><span>🍔 Hamburguesa</span><span>Preparado al momento</span></div>
+                        <button class="add-button" type="button" data-add="smash">Agregar al pedido <span aria-hidden="true">+</span></button>
+                    </div>
+                </article>
+
+                <article class="product-card" id="pizza" data-category="pizza">
+                    <div class="product-image">
+                        <span class="product-tag tag-coral">Para compartir</span>
+                        <img src="../assets/images/img21.png" alt="Pizza de la casa">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-title-row"><h2>Pizza de la casa</h2><span class="product-price">$12.50</span></div>
+                        <p>Masa doradita, salsa de tomate, mozzarella fundida y una mezcla de ingredientes clásicos.</p>
+                        <div class="product-meta"><span>🍕 Pizza</span><span>Ideal para compartir</span></div>
+                        <button class="add-button" type="button" data-add="pizza">Agregar al pedido <span aria-hidden="true">+</span></button>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="venezolanos">
+                    <div class="product-image">
+                        <span class="product-tag tag-green">Sabor local</span>
+                        <img src="../assets/images/img22.png" alt="Tumbarrancho zuliano">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-title-row"><h2>Tumbarrancho zuliano</h2><span class="product-price">$7.50</span></div>
+                        <p>El clásico maracucho con mortadela, queso, repollo y salsas, crujiente por fuera.</p>
+                        <div class="product-meta"><span>🥪 Tradición venezolana</span><span>Porción individual</span></div>
+                        <button class="add-button" type="button" data-add="tumbarrancho">Agregar al pedido <span aria-hidden="true">+</span></button>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="venezolanos">
+                    <div class="product-image">
+                        <span class="product-tag tag-green">De la casa</span>
+                        <img src="../assets/images/img25.png" alt="Patacón maracucho">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-title-row"><h2>Patacón maracucho</h2><span class="product-price">$8.50</span></div>
+                        <p>Plátano verde crujiente con carne, queso, vegetales frescos y salsas de la casa.</p>
+                        <div class="product-meta"><span>🍌 Favorito venezolano</span><span>Bien resuelto</span></div>
+                        <button class="add-button" type="button" data-add="patacon">Agregar al pedido <span aria-hidden="true">+</span></button>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="acompanantes">
+                    <div class="product-image">
+                        <span class="product-tag tag-coral">Para compartir</span>
+                        <img src="../assets/images/img26.png" alt="Salchipapas full">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-title-row"><h2>Salchipapas full</h2><span class="product-price">$7.00</span></div>
+                        <p>Papas doradas y salchicha, con queso fundido y un toque de nuestras salsas especiales.</p>
+                        <div class="product-meta"><span>🍟 Para picar</span><span>Porción generosa</span></div>
+                        <button class="add-button" type="button" data-add="salchipapas">Agregar al pedido <span aria-hidden="true">+</span></button>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="acompanantes">
+                    <div class="product-image">
+                        <span class="product-tag">Clásico</span>
+                        <img src="../assets/images/img24.png" alt="Perro caliente especial">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-title-row"><h2>Perro caliente especial</h2><span class="product-price">$6.50</span></div>
+                        <p>Pan suave, salchicha a la plancha, papitas crujientes y el balance perfecto de salsas.</p>
+                        <div class="product-meta"><span>🌭 Un clásico</span><span>Preparado al momento</span></div>
+                        <button class="add-button" type="button" data-add="perro">Agregar al pedido <span aria-hidden="true">+</span></button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <aside class="cart-panel" id="carrito" aria-labelledby="cart-title">
+            <div class="cart-heading">
+                <div><span class="eyebrow">TU SELECCIÓN</span><h2 id="cart-title">Mi pedido</h2></div>
+                <span class="cart-count cart-count-panel" id="cart-count-panel">0</span>
+            </div>
+            <div class="cart-items" id="cart-items" aria-live="polite">
+                <div class="cart-empty">
+                    <span class="empty-icon" aria-hidden="true">＋</span>
+                    <p>Tu pedido está esperando algo rico.</p>
+                    <span>Agrega un producto para empezar.</span>
+                </div>
+            </div>
+            <div class="cart-total">
+                <span>Subtotal</span>
+                <strong id="cart-total">$0.00</strong>
+            </div>
+            <p class="cart-disclaimer">El total es referencial. El pedido no se envía desde esta página.</p>
+            <button class="clear-cart" id="clear-cart" type="button" disabled>Vaciar pedido</button>
+        </aside>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand brand-footer" href="../index.html"><span class="brand-mark">F</span><span>fritos<span class="brand-accent">chips</span></span></a>
+        <p>Buenos antojos, mejores momentos.</p>
+        <span>© 2026 Fritos Chips</span>
+    </footer>
+
+    <script src="../js/menu.js"></script>
+</body>
+</html>
